@@ -1,0 +1,1 @@
+Write a program that makes some optimizations and improvements to the standard greedy solution of the Haplotype Phasing problem. I want my program to be significantly better in regards to speed/space than the brute force solution, while maintaining comparable accuracy. 
