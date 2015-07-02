@@ -1,4 +1,4 @@
-My project is Project 1, Haplotype Phasing: Minimum Parsimony Formulation, on easy difficulty. Even though people's genetics are displayed as haplotypes, it is far more cost efficient to collect data in the form of genotypes. Thus, it is desirable to calculate likely haplotypes from these genotypes. 
+My project is Project 1, Haplotype Phasing: Minimum Parsimony Formulation. Even though people's genetics are displayed as haplotypes, it is far more cost efficient to collect data in the form of genotypes. Thus, it is desirable to calculate likely haplotypes from these genotypes. 
 
 Further we know that real haplotypes tend to have low variability, therefore seeking a minimum parsimony formulation is a solid approximate solution to converting genotypes to haplotypes.
 
